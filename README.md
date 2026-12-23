@@ -131,6 +131,66 @@ mindmap
     <img src="https://github.com/cybersecurity-dev/cybersecurity-dev/blob/main/assets/bar.gif">
 </p>
 
+```mermaid
+timeline
+    title Docker Evolution - Major Milestones
+
+    2000 : FreeBSD Jails
+         : Container isolation foundations
+
+    2008 : LXC
+         : Linux container technology
+
+    2013 : Docker Released
+         : Open-source container platform
+
+    2014 : Docker 1.0
+         : Production-ready containers
+         : Docker Compose origins
+
+    2015 : OCI Founded
+         : Container standardization
+         : runC
+
+    2016 : Docker Swarm Mode
+         : Native orchestration
+         : Docker Desktop origins
+
+    2017 : Moby Project
+         : Docker CE and EE
+         : OCI 1.0
+
+    2018 : BuildKit
+         : Modern image building
+
+    2019 : Docker Buildx
+         : Multi-platform builds
+
+    2020 : Docker 20.10
+         : Rootless and cgroups v2
+
+    2021 : Compose V2
+         : Go implementation
+
+    2022 : Compose V2 GA
+         : Docker CLI integration
+
+    2023 : Docker 23
+         : BuildKit default
+         : Docker Scout
+
+    2024 : OCI 1.1
+         : Updated container standards
+
+    2025 : Docker 29
+         : Compose V5
+
+    2026 : Modern Docker
+         : Security and supply-chain protection
+```
+
+
+
 Reusable Docker Toolkit Scripting for Development Environment
 
 ## Docker Help
